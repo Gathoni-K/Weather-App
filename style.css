@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+body{
+    background: url(images/naruto.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+body::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.15);
+     backdrop-filter: blur(15px);
+}
+
+
+/* Begin Header Section, only contains our input field and our search button */
+.weather-container{
+    border: solid black;
+    width: 350px;
+    min-height: 500px;
+    z-index: 1;
+    padding: 20px;
+    backdrop-filter: blur(100px);
+    border-radius: 12px;
+    background: linear-gradient(
+        to top, rgba(0, 0, 0, 0.15),
+        rgba(255, 255, 255, 0.15)
+    );
+}
+.input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.input img{
+    width: 30px;
+}
+.input input{
+    outline: none;
+    border: 3px solid transparent;
+    padding: 10px 16px;
+    border-radius: 1.5rem;
+    font-weight: 500;
+    transition: 0.25s border;
+    background: rgba(0, 0, 0, 0.15);
+}
+.input-city:focus{
+    border: 3px solid rgba(0, 0, 0, 0.15);
+}
+.search-btn{
+    position: absolute;
+    right: 46px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+}
+.input input::placeholder{
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.75);
+}
+.input .search-btn:hover{
+    cursor: pointer;
+}
+/* End Header section */
+
+/* Begin weather-info-container, where all our weather info is displayed */
+.weather-info-container{
+    margin-top: 25px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Begin our location container, contains our city name and the date */
+.location-date-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.location{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.city-name img{
+    width: 30px;
+}
+/* End our location container */
+
+/* Begin our weather summary container */
+.temperature-summary-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.temperature-summary-container img{
+    width: 150px;
+  
+}
+.temp-summary h4{
+    font-weight: 200;
+}
+.condition-txt{
+    margin-bottom: 0.5rem;
+    font-weight: 300;
+}
+/* End our temperature summary container */
+
+/* Begin our atmosphere summary conditions container */
+.atmosphere-summary-conditions{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.atmosphere-summary-conditions img{
+    width: 40px;
+}
+.atmosphere-summary-conditions h4{
+    font-weight: 300;
+}
+.atmosphere-summary-conditions h5{
+    font-weight: 250;
+}
+/* End our atmosphere conditions container */
+
+/* Begin our forecast conditions summary container */
+.forecast-conditions-summary{
+    display: flex;
+    gap: 15px;
+    overflow:scroll;
+}
+.forecast-item{
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 1rem;
+    padding: 5px;
+}
+.forecast-item img{
+    width: 70px;
+}
+.forecast-item h5{
+    font-weight: 400;
+}
+/* End our forecast conditions summary section */
+
+
+/* Setting up our default weather map look */
+
+/* Begin search city container */
+.search-city, .error
+{
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.search-image img,
+.error-image img{
+    width: 250px;
+    border-radius: 1.5rem;
+}
+.search-txt h4,
+.error-txt h4{
+    font-weight: 300;
+    margin-top: 10px;
+}
+
+/* Combined styling for our error and search city sections */
+
+
+

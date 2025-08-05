@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+  </head> 
+  <body>
+
+<div class="weather-container">
+  
+  <header class="input">
+    <input type="text" placeholder="Enter City Name Here" class="input-city">
+    <img src="images/search.png" class="search-btn">
+  </header>
+
+
+  <section class="weather-info-container" style="display: none;">
+    
+
+<div class="location-date-container">
+  <div class="city-name">
+    <img src="images/location.png">
+    <h3 class="city-name">Jakarta</h3>
+  </div>
+    <h4 class="current-date">Mon Aug 04</h4>
+  
+</div>
+
+<div class="temperature-summary-container">
+  <img src="images/cloudy.png">
+  <div class="temp-summary">
+    <h3 class="condition-txt">Cloudy</h3>
+    <h4>Temp</h4>
+    <h4 class="temp-txt">29°C</h4>
+  </div>
+</div>
+
+<div class="atmosphere-summary-conditions">
+  <div class="humidity">
+    <img src="images/humidity.png">
+    <h4 class="humidity">Humidity</h4>
+    <h5 class="humidity-txt">50%</h5>
+  </div>
+  <div class="wind-speed">
+    <img src="images/wind.png">
+    <h4 class="wind-speed">Wind Speed</h4>
+    <h5 class="wind-speed-txt">5 m/s</h5>
+  </div>
+</div>
+
+<div class="forecast-conditions-summary">
+  <div class="forecast-item">
+    <h5 class="date-txt">Aug 05</h5>
+    <img src="images/lightshowersandsun.png" class="weather-summary-img">
+    <h5 class="temp-txt">22°C</h5>
+  </div>
+
+  <div class="forecast-item">
+    <h5 class="date-txt">Aug 05</h5>
+    <img src="images/lightshowersandsun.png">
+    <h5 class="temp-txt">22°C</h5>
+  </div>
+
+  <div class="forecast-item">
+    <h5 class="date-txt">Aug 05</h5>
+    <img src="images/lightshowersandsun.png">
+    <h5 class="temp-txt">22°C</h5>
+  </div>
+
+  <div class="forecast-item">
+    <h5 class="date-txt">Aug 05</h5>
+    <img src="images/lightshowersandsun.png">
+    <h5 class="temp-txt">22°C</h5>
+  </div>
+
+  <div class="forecast-item">
+    <h5 class="date-txt">Aug 05</h5>
+    <img src="images/lightshowersandsun.png">
+    <h5 class="temp-txt">22°C</h5>
+  </div>
+  
+</div>
+
+
+
+</section>
+
+<section class="search-city">
+  <div class="search-image">
+    <img src="images/search-city.png">
+  </div>
+  <div class="search-txt">
+    <h2>Search City</h2>
+    <h4>Find weather information on any city. </h4>
+  </div>
+</section>
+
+
+<section class="error" style="display: none;">
+  <div class="error-image">
+    <img src="images/not-found.png">
+  </div>
+  <div class="error-txt">
+    <h2>Wupsie! The City you have entered is invalid.</h2>
+    <h4>Enter another city.</h4>
+  </div>
+</section>
+
+
+
+</div>
+
+
+    <script src="script.js">       
+    </script>
+
+
+  </body>
+</html>
